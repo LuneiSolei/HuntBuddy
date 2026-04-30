@@ -275,7 +275,6 @@ public class Plugin: IDalamudPlugin {
 							Name = CultureInfo.InvariantCulture.TextInfo.ToTitleCase(
 								mobHuntOrderRow.Target.Value.Name.Value.Singular.ToString()),
 							TerritoryName = mobHuntOrderRow.Target.Value.Map.Value.PlaceName.Value.Name.ToString(),
-								// mobHuntOrderRow.Target.Value.TerritoryType.Value.PlaceName.Value.Name.ToString(),
 							ExpansionName = mobHuntOrderRow.Target.Value.Map.Value.TerritoryType.Value
 								.ExVersion.Value.Name.ToString(),
 							ExpansionId = mobHuntOrderRow.Target.Value.Map.Value.TerritoryType.Value
